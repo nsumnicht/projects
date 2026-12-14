@@ -22,39 +22,6 @@
           "events": []
         },
         {
-          "symbol": "SMMT",
-          "company": "Summit Therapeutics",
-          "events": [
-            {
-              "label": "FDA decision",
-              "date": "2026-11-14",
-              "notes": ""
-            }
-          ]
-        },
-        {
-          "symbol": "CAPR",
-          "company": "Capricor Therapeutics",
-          "events": [
-            {
-              "label": "FDA decision",
-              "date": "2026-11-22",
-              "notes": ""
-            }
-          ]
-        },
-        {
-          "symbol": "CYTK",
-          "company": "Cytokinetics",
-          "events": [
-            {
-              "label": "FDA decision",
-              "date": "2026-11-14",
-              "notes": "aficamten label expansion to a second form of hypertrophic cardiomyopathy; date from company regulatory filing, not an estimate"
-            }
-          ]
-        },
-        {
           "symbol": "PRAX",
           "company": "Praxis Precision Medicines",
           "events": [
@@ -69,6 +36,22 @@
               "notes": "essential tremor drug, carries FDA breakthrough designation; FDA target date set after formal acceptance of the application, not an estimate"
             }
           ]
+        },
+        {
+          "symbol": "ANVS",
+          "company": "Annovis Bio",
+          "events": [
+            {
+              "label": "DUET-AD Phase 3 six-month results",
+              "date": "2027-03-31",
+              "notes": "placeholder for end of month: company says readout in March 2027 with no exact day; database lock set for 2027-02-08"
+            }
+          ]
+        },
+        {
+          "symbol": "SLS",
+          "company": "SELLAS Life Sciences",
+          "events": []
         }
       ]
     },
@@ -293,16 +276,6 @@
           "symbol": "XE",
           "company": "X-Energy",
           "events": []
-        },
-        {
-          "symbol": "LEU",
-          "company": "Centrus Energy",
-          "events": []
-        },
-        {
-          "symbol": "CCJ",
-          "company": "Cameco",
-          "events": []
         }
       ]
     },
@@ -333,33 +306,15 @@
           ]
         },
         {
-          "symbol": "QS",
-          "company": "QuantumScape",
-          "events": []
-        }
-      ]
-    },
-    {
-      "name": "3D Printing",
-      "policy_areas": [
-        "Commerce",
-        "Science, Technology, Communications"
-      ],
-      "keywords": [
-        "additive manufacturing",
-        "3D printing",
-        "advanced manufacturing"
-      ],
-      "tickers": [
-        {
-          "symbol": "DDD",
-          "company": "3D Systems",
-          "events": []
-        },
-        {
-          "symbol": "XMTR",
-          "company": "Xometry",
-          "events": []
+          "symbol": "EOSE",
+          "company": "Eos Energy Enterprises",
+          "events": [
+            {
+              "label": "Q4 earnings report",
+              "date": "2027-02-19",
+              "notes": "estimate, from a third-party earnings calendar, not company-announced"
+            }
+          ]
         }
       ]
     },
@@ -435,6 +390,112 @@
               "label": "Quarterly earnings report",
               "date": "2026-12-02",
               "notes": "company-confirmed"
+            }
+          ]
+        },
+        {
+          "symbol": "FTNT",
+          "company": "Fortinet",
+          "events": []
+        },
+        {
+          "symbol": "PANW",
+          "company": "Palo Alto Networks",
+          "events": []
+        }
+      ]
+    },
+    {
+      "name": "AI",
+      "policy_areas": [
+        "Science, Technology, Communications",
+        "Transportation and Public Works"
+      ],
+      "keywords": [
+        "artificial intelligence",
+        "autonomous vehicle",
+        "automated driving",
+        "self-driving",
+        "commercial motor vehicle",
+        "data center",
+        "cloud computing"
+      ],
+      "tickers": [
+        {
+          "symbol": "KDK",
+          "company": "Kodiak AI",
+          "events": [
+            {
+              "label": "Driverless long-haul launch target",
+              "date": "2026-12-31",
+              "notes": "company target, reaffirmed on the Q3 2026 call; not a confirmed launch"
+            }
+          ]
+        },
+        {
+          "symbol": "NBIS",
+          "company": "Nebius Group",
+          "events": [
+            {
+              "label": "Q4 earnings report",
+              "date": "2027-02-11",
+              "notes": "estimate, from a third-party earnings calendar, not company-announced"
+            }
+          ]
+        },
+        {
+          "symbol": "ANT",
+          "company": "Anthropic",
+          "events": []
+        },
+        {
+          "symbol": "CRWV",
+          "company": "CoreWeave",
+          "events": [
+            {
+              "label": "Removed from Nasdaq-100, effective before market open",
+              "date": "2026-12-21",
+              "notes": "confirmed by Nasdaq annual reconstitution announcement on 2026-12-11"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Quantum Computing",
+      "policy_areas": [
+        "Science, Technology, Communications"
+      ],
+      "keywords": [
+        "quantum",
+        "National Quantum Initiative",
+        "post-quantum cryptography"
+      ],
+      "tickers": [
+        {
+          "symbol": "IONQ",
+          "company": "IonQ",
+          "events": [
+            {
+              "label": "Q4 earnings report",
+              "date": "2027-02-24",
+              "notes": "estimate, from a third-party earnings calendar, not company-announced"
+            }
+          ]
+        },
+        {
+          "symbol": "QBTS",
+          "company": "D-Wave Quantum",
+          "events": []
+        },
+        {
+          "symbol": "RGTI",
+          "company": "Rigetti Computing",
+          "events": [
+            {
+              "label": "C-DAC system acceptance deadline for 2026 revenue target",
+              "date": "2026-12-31",
+              "notes": "derived from end of Q4: company says its roughly 20 million dollar 2026 target depends on C-DAC accepting the system in Q4; not a company-announced date"
             }
           ]
         }
